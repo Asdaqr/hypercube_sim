@@ -32,14 +32,13 @@ module-name = "hypercube_sim.native"
 [tool.maturin.generate-ci.github]
 trusted-publishing = true
 publishing-environment = "release"
-args = "--find-interpreter"
 
 [tool.maturin.generate-ci.github.linux]
 manylinux = "2_28"
 targets = ["x86_64", "aarch64"]
 
 [tool.maturin.generate-ci.github.windows]
-targets = ["x86_64"]
+targets = ["x64", "aarch64"]
 
 [tool.maturin.generate-ci.github.macos]
 targets = ["x86_64", "aarch64"]
